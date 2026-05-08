@@ -1,0 +1,23 @@
+{
+  "version": "1",
+  "name": "build-dispatch",
+  "description": "Marketplace hosting the build-dispatch plugin.",
+  "owner": {
+    "name": "Chris",
+    "url": "https://github.com/cstaulbee"
+  },
+  "plugins": [
+    {
+      "name": "build-dispatch",
+      "source": {
+        "type": "git",
+        "url": ".",
+        "path": "."
+      },
+      "description": "Autonomous build orchestrator: parallel TDD pipelines per beads epic, one PR per epic.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/cstaulbee/build-dispatch",
+      "license": "MIT"
+    }
+  ]
+}

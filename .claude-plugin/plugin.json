@@ -1,0 +1,20 @@
+{
+  "name": "build-dispatch",
+  "version": "0.1.0",
+  "description": "Autonomous build orchestrator for Claude Code: picks up the next beads epic, dispatches parallel TDD pipelines (tester -> builder -> validator -> merger) in git worktrees, and ships one PR per epic.",
+  "author": {
+    "name": "Chris",
+    "url": "https://github.com/cstaulbee"
+  },
+  "homepage": "https://github.com/cstaulbee/build-dispatch",
+  "repository": "https://github.com/cstaulbee/build-dispatch",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "beads",
+    "tdd",
+    "orchestrator",
+    "build-pipeline",
+    "git-worktree"
+  ]
+}
